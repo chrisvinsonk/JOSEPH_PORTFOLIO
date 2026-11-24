@@ -5,7 +5,8 @@
   --teal:#4D9C96; --ice:#F3F6F8; --warm:#F6F7F5; --graphite:#343C45; --steel:#6386A6;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;scroll-snap-type:y mandatory}
+section{scroll-snap-align:start;scroll-margin-top:72px}
 body{font-family:'Manrope',sans-serif;background:var(--obsidian);color:var(--ice);line-height:1.6;overflow-x:hidden}
 #root{min-height:100vh}
 h1,h2,h3{font-family:'Space Grotesk',sans-serif;letter-spacing:-.02em}
