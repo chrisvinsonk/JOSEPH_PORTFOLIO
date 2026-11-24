@@ -9,8 +9,8 @@ function NetworkSphere() {
     const arr = new Float32Array(1200 * 3)
     for (let i = 0; i < 1200; i++) {
       const r = 2.2
-      const theta = Math.random() * Math.PI * 2
-      const phi = Math.acos(2 * Math.random() - 1)
+      const theta = (i * 2.399963) // golden angle
+      const phi = Math.acos(1 - (2 * (i + 0.5)) / 1200)
       arr[i*3] = r * Math.sin(phi) * Math.cos(theta)
       arr[i*3+1] = r * Math.sin(phi) * Math.sin(theta)
       arr[i*3+2] = r * Math.cos(phi)
@@ -35,8 +35,8 @@ function ConnectionLines() {
   const lines = useMemo(() => {
     const pts = []
     for (let i = 0; i < 40; i++) {
-      const a = new THREE.Vector3((Math.random()-0.5)*4, (Math.random()-0.5)*4, (Math.random()-0.5)*4)
-      const b = new THREE.Vector3((Math.random()-0.5)*4, (Math.random()-0.5)*4, (Math.random()-0.5)*4)
+      const a = new THREE.Vector3(Math.sin(i*1.3)*2, Math.cos(i*0.9)*2, Math.sin(i*0.7)*2)
+      const b = new THREE.Vector3(Math.cos(i*1.1)*2, Math.sin(i*1.7)*2, Math.cos(i*0.5)*2)
       pts.push(a, b)
     }
     const geo = new THREE.BufferGeometry().setFromPoints(pts)

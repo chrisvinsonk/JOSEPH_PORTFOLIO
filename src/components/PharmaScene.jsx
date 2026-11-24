@@ -1,6 +1,5 @@
 import { Canvas, useFrame } from '@react-three/fiber'
 import { useRef, useMemo } from 'react'
-import * as THREE from 'three'
 
 function Molecules() {
   const ref = useRef()
@@ -8,8 +7,8 @@ function Molecules() {
     const arr = []
     for (let i = 0; i < 24; i++) {
       arr.push({
-        pos: [(Math.random()-0.5)*4, (Math.random()-0.5)*4, (Math.random()-0.5)*4],
-        scale: 0.15 + Math.random()*0.25,
+        pos: [Math.sin(i*1.3)*1.8, Math.cos(i*0.9)*1.8, Math.sin(i*0.7)*1.8],
+        scale: 0.15 + (i % 5) * 0.05,
       })
     }
     return arr

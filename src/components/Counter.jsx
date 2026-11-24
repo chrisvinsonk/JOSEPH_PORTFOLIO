@@ -1,6 +1,5 @@
 import { useEffect, useRef } from 'react'
 import { useInView } from 'framer-motion'
-import { useRef as useR } from 'react'
 
 export default function Counter({ value, suffix = '', prefix = '' }) {
   const ref = useRef(null)
@@ -9,7 +8,6 @@ export default function Counter({ value, suffix = '', prefix = '' }) {
     if (!inView) return
     const el = ref.current
     const num = parseFloat(String(value).replace(/[^0-9.]/g, ''))
-    let start = 0
     const dur = 1800
     const t0 = performance.now()
     const step = (t) => {
