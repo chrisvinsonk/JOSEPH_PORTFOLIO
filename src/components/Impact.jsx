@@ -11,7 +11,7 @@ const stats = [
 
 export default function Impact() {
   return (
-    <section className="section impact">
+    <section className="section impact cream">
       <div className="container">
         <motion.p className="eyebrow" initial={{opacity:0}} whileInView={{opacity:1}} viewport={{once:true}}>EXECUTIVE IMPACT</motion.p>
         <motion.h2 className="big-title" initial={{opacity:0,y:40}} whileInView={{opacity:1,y:0}} viewport={{once:true}} transition={{duration:.9}}>

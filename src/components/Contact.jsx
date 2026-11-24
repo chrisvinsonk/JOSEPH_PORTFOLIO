@@ -2,7 +2,7 @@ import { motion } from 'framer-motion'
 
 export default function Contact() {
   return (
-    <section id="contact" className="section contact">
+    <section id="contact" className="section contact forest">
       <div className="container contact-inner">
         <motion.h2 className="huge" initial={{opacity:0,y:40}} whileInView={{opacity:1,y:0}} viewport={{once:true}} transition={{duration:1}}>
           Technology connects everything.<br/>Leadership makes it matter.

@@ -19,7 +19,7 @@ function Molecules() {
       {spheres.map((s, i) => (
         <mesh key={i} position={s.pos}>
           <sphereGeometry args={[s.scale, 16, 16]} />
-          <meshStandardMaterial color={i % 2 === 0 ? '#438EFF' : '#4D9C96'} transparent opacity={0.85} />
+          <meshStandardMaterial color={i % 2 === 0 ? '#173D32' : '#B08B52'} transparent opacity={0.85} />
         </mesh>
       ))}
     </group>
@@ -29,8 +29,8 @@ function Molecules() {
 export default function PharmaScene() {
   return (
     <Canvas camera={{ position: [0,0,6], fov: 50 }} dpr={[1,1.5]} gl={{ alpha: true, antialias: true }}>
-      <ambientLight intensity={0.5} />
-      <pointLight position={[4,4,4]} intensity={1.2} color="#438EFF" />
+      <ambientLight intensity={0.6} />
+      <pointLight position={[4,4,4]} intensity={1.2} color="#B08B52" />
       <Molecules />
     </Canvas>
   )

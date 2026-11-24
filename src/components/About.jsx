@@ -2,7 +2,7 @@ import { motion } from 'framer-motion'
 
 export default function About() {
   return (
-    <section id="about" className="section about">
+    <section id="about" className="section about deep">
       <div className="container two-col">
         <div>
           <motion.p className="eyebrow" initial={{opacity:0}} whileInView={{opacity:1}} viewport={{once:true}}>ABOUT</motion.p>

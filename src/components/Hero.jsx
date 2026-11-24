@@ -18,10 +18,10 @@ export default function Hero() {
             JOSEPH<br/>JOS
           </motion.h1>
           <motion.p className="headline" initial={{opacity:0}} animate={{opacity:1}} transition={{delay:.7,duration:1}}>
-            Connecting enterprise technology with business outcomes.
+            Connecting technology.<br/>Delivering impact.
           </motion.p>
           <motion.p className="support" initial={{opacity:0}} animate={{opacity:1}} transition={{delay:.9,duration:1}}>
-            21+ years of experience transforming enterprise technology, managing global delivery and connecting complex business operations with scalable digital systems.
+            21+ years of experience across enterprise technology, product leadership, global service delivery and business transformation.
           </motion.p>
           <motion.p className="meta" initial={{opacity:0}} animate={{opacity:1}} transition={{delay:1.05,duration:1}}>
             Basel, Switzerland · Technical Product Manager — Johnson & Johnson

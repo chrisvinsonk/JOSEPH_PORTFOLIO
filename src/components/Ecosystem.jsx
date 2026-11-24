@@ -24,7 +24,7 @@ export default function Ecosystem() {
   const activeNode = domains.find(d => d.id === active)
   const connected = new Set(edges.filter(e => e.includes(active)).flat())
   return (
-    <section id="expertise" className="section ecosystem">
+    <section id="expertise" className="section ecosystem sage">
       <div className="container">
         <p className="eyebrow">ENTERPRISE ECOSYSTEM</p>
         <h2 className="big-title">An interconnected enterprise architecture.</h2>
@@ -36,16 +36,16 @@ export default function Ecosystem() {
                 const b = domains.find(d => d.id === e[1])
                 const hl = e.includes(active)
                 return <line key={i} x1={a.x} y1={a.y} x2={b.x} y2={b.y}
-                  stroke={hl ? '#438EFF' : 'rgba(99,134,166,0.25)'} strokeWidth={hl ? 0.6 : 0.3} />
+                  stroke={hl ? '#B08B52' : 'rgba(83,107,79,0.35)'} strokeWidth={hl ? 0.6 : 0.3} />
               })}
               {domains.map(d => {
                 const hl = d.id === active || connected.has(d.id)
                 return (
                   <g key={d.id} onClick={() => setActive(d.id)} style={{cursor:'pointer'}}>
                     <circle cx={d.x} cy={d.y} r={hl ? 2.6 : 1.8}
-                      fill={d.id === active ? '#438EFF' : (hl ? '#4D9C96' : '#183A5A')}
+                      fill={d.id === active ? '#173D32' : (hl ? '#536B4F' : '#A8B5A4')}
                       stroke="#F3F6F8" strokeWidth="0.3" />
-                    <text x={d.x} y={d.y - 3.2} textAnchor="middle" fontSize="2.4" fill="#F3F6F8" fontFamily="Manrope">{d.label}</text>
+                    <text x={d.x} y={d.y - 3.2} textAnchor="middle" fontSize="2.4" fill="#292D29" fontFamily="DM Sans">{d.label}</text>
                   </g>
                 )
               })}

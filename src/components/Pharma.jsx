@@ -4,7 +4,7 @@ const PharmaScene = lazy(() => import('./PharmaScene'))
 
 export default function Pharma() {
   return (
-    <section className="section pharma">
+    <section className="section pharma cream">
       <div className="container two-col">
         <motion.div initial={{opacity:0,scale:.95}} whileInView={{opacity:1,scale:1}} viewport={{once:true}} transition={{duration:1}} className="pharma-visual">
           <Suspense fallback={null}><PharmaScene /></Suspense>

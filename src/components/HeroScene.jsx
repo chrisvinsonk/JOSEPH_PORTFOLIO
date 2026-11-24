@@ -25,7 +25,7 @@ function NetworkSphere() {
   })
   return (
     <Points ref={ref} positions={positions} stride={3} frustumCulled={false}>
-      <PointMaterial transparent color="#438EFF" size={0.04} sizeAttenuation depthWrite={false} opacity={0.9} />
+      <PointMaterial transparent color="#173D32" size={0.04} sizeAttenuation depthWrite={false} opacity={0.9} />
     </Points>
   )
 }
@@ -45,7 +45,7 @@ function ConnectionLines() {
   useFrame((_, delta) => { if (ref.current) ref.current.rotation.y -= delta * 0.06 })
   return (
     <lineSegments ref={ref} geometry={lines}>
-      <lineBasicMaterial color="#4D9C96" transparent opacity={0.25} />
+      <lineBasicMaterial color="#536B4F" transparent opacity={0.35} />
     </lineSegments>
   )
 }
@@ -53,8 +53,8 @@ function ConnectionLines() {
 export default function HeroScene() {
   return (
     <Canvas camera={{ position: [0, 0, 6], fov: 55 }} dpr={[1, 1.5]} gl={{ antialias: true, alpha: true }}>
-      <ambientLight intensity={0.4} />
-      <pointLight position={[5,5,5]} intensity={1.2} color="#438EFF" />
+      <ambientLight intensity={0.6} />
+      <pointLight position={[5,5,5]} intensity={1.2} color="#B08B52" />
       <NetworkSphere />
       <ConnectionLines />
       <OrbitControls enableZoom={false} enablePan={false} autoRotate autoRotateSpeed={0.4} />
