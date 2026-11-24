@@ -19,8 +19,8 @@ export default function About() {
             He understands both the depth of enterprise systems and the realities of global operations — and how to align teams, vendors and platforms with business outcomes.
           </motion.p>
         </div>
-        <motion.div className="about-visual" initial={{opacity:0,scale:.95}} whileInView={{opacity:1,scale:1}} viewport={{once:true}} transition={{duration:1}}>
-          <div className="mol-grid" />
+        <motion.div className="about-visual portrait-wrap" initial={{opacity:0,scale:.95}} whileInView={{opacity:1,scale:1}} viewport={{once:true}} transition={{duration:1}}>
+          <img src="/joseph.png" alt="Joseph Jos" className="portrait" />
         </motion.div>
       </div>
     </section>
