@@ -7,6 +7,9 @@ export default function Hero() {
     <section id="home" className="hero">
       <div className="hero-bg" />
       <div className="container hero-grid">
+        <div className="hero-visual">
+          <Suspense fallback={null}><HeroScene /></Suspense>
+        </div>
         <div className="hero-text">
           <motion.p className="eyebrow" initial={{opacity:0,y:20}} animate={{opacity:1,y:0}} transition={{delay:.2,duration:.8}}>
             TECHNICAL PRODUCT LEADER
@@ -27,9 +30,6 @@ export default function Hero() {
             <a href="#experience" className="btn primary">Explore my journey</a>
             <a href="#contact" className="btn ghost">Get in touch</a>
           </motion.div>
-        </div>
-        <div className="hero-visual">
-          <Suspense fallback={null}><HeroScene /></Suspense>
         </div>
       </div>
       <div className="scroll-hint">SCROLL</div>

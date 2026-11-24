@@ -10,8 +10,12 @@ export default function Contact() {
         <motion.p initial={{opacity:0}} whileInView={{opacity:1}} viewport={{once:true}} transition={{delay:.3}}>
           Basel, Switzerland
         </motion.p>
-        <motion.p className="muted" initial={{opacity:0}} whileInView={{opacity:1}} viewport={{once:true}} transition={{delay:.4}}>
-          LinkedIn and email available on request.
+        <motion.div className="contact-links" initial={{opacity:0}} whileInView={{opacity:1}} viewport={{once:true}} transition={{delay:.4}}>
+          <a href="https://www.linkedin.com/in/josephjos/" target="_blank" rel="noreferrer" className="btn ghost">LinkedIn</a>
+          <a href="mailto:joseph.jos@gmail.com" className="btn primary">Email</a>
+        </motion.div>
+        <motion.p className="muted" initial={{opacity:0}} whileInView={{opacity:1}} viewport={{once:true}} transition={{delay:.5}}>
+          joseph.jos@gmail.com
         </motion.p>
       </div>
     </section>
