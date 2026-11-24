@@ -1,3 +1,19 @@
-:root { color-scheme: dark; }
-html, body, #root { height: 100%; }
-body { margin: 0; }
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Manrope:wght@300;400;500;600;700;800&family=DM+Serif+Display&family=JetBrains+Mono:wght@300;400;500&display=swap');
+
+:root {
+  --obsidian:#080E18; --midnight:#101D30; --deep:#183A5A; --electric:#438EFF;
+  --teal:#4D9C96; --ice:#F3F6F8; --warm:#F6F7F5; --graphite:#343C45; --steel:#6386A6;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Manrope',sans-serif;background:var(--obsidian);color:var(--ice);line-height:1.6;overflow-x:hidden}
+#root{min-height:100vh}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif;letter-spacing:-.02em}
+.serif{font-family:'DM Serif Display',serif}
+.mono{font-family:'JetBrains Mono',monospace}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.section{padding:8rem 0;position:relative}
+.container{max-width:1320px;margin:0 auto;padding:0 2rem}
+@media(max-width:768px){.section{padding:5rem 0}.container{padding:0 1.25rem}}
+.reduced-motion *{animation:none!important;transition:none!important}
